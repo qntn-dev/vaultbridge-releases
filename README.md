@@ -2,6 +2,8 @@
 
 Vaultbridge gives you one interface for **Keeper, 1Password and IT Glue**. Connect the accounts you already use and search them together in the desktop app or browser extension. Each login stays in its original vault.
 
+**[All releases](https://github.com/qntn-dev/vaultbridge-releases/releases)** | [Windows 0.2.70 (preview)](https://github.com/qntn-dev/vaultbridge-releases/releases/tag/v0.2.70) | [Windows 0.2.28](https://github.com/qntn-dev/vaultbridge-releases/releases/tag/v0.2.28) | [Windows 0.2.26](https://github.com/qntn-dev/vaultbridge-releases/releases/tag/v0.2.26) | [Mac & Windows 0.1.0](https://github.com/qntn-dev/vaultbridge-releases/releases/tag/v0.1.0)
+
 ## Find the right account
 
 Select **All Items** and search by title, username or website. A search for `microsoft` can bring up your work account from Keeper, your personal account from 1Password and client accounts from IT Glue in the same list. Click a vault in the sidebar to search just that vault.
