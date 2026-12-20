@@ -1,27 +1,55 @@
-# Vaultbridge for Windows
+# Vaultbridge
 
-Vaultbridge is one password manager on top of the vaults you already use. It connects to Keeper, 1Password and IT Glue and brings them together in a single app and a single browser extension.
+Vaultbridge gives you one interface for **Keeper, 1Password and IT Glue**. Connect the accounts you already use and search them together in the desktop app or browser extension. Each login stays in its original vault.
 
-It's for people who work in several vaults at once, like an IT team with customer passwords in IT Glue and their own in Keeper. Instead of three apps and three browser extensions, you have one list and one search across all of them.
+## Find the right account
 
-Your passwords stay in those vaults. A new or changed login goes straight into the vault you pick, so colleagues who use that vault see it too.
+Select **All Items** and search by title, username or website. A search for `microsoft` can bring up your work account from Keeper, your personal account from 1Password and client accounts from IT Glue in the same list. Click a vault in the sidebar to search just that vault.
 
-You can connect more than one Keeper account, and the app sits in the system tray so the extension always works.
+The browser extension also searches IT Glue organisation names. For example, `bakker microsoft` finds Bakker’s login even if its title is just “Microsoft”. Open the result to check the account and folder before using it.
 
-## Installing
+## Where changes go
 
-1. Download the newest version under Releases. Run the setup file, or unzip the zip and double-click `Installeer.cmd`. No administrator rights needed.
-2. Start Vaultbridge from the Start menu and add your vaults. The app walks you through signing in.
-3. Add the extension to Chrome or Edge: open `chrome://extensions` (Edge: `edge://extensions`), turn on Developer mode, click Load unpacked and pick `%LOCALAPPDATA%\Kluis\venster\pagina`.
+Edits go back to the original vault. If you change a shared password in Keeper through Vaultbridge, your colleagues see the new password in Keeper, even if they don’t use Vaultbridge.
 
-Keeper needs 64-bit Python on your PC. If it's missing, the app tells you and links to the download.
+For a new login, click **+** in the desktop app and choose a Keeper account or a 1Password vault under **Save in**. You can edit existing IT Glue logins with write access, but you’ll need to create new ones in IT Glue itself.
 
-The releases aren't signed yet, so Windows first shows "Windows protected your PC". Click More info, then Run anyway.
+## Downloads
 
-## Updates
+For all three password managers, choose the Windows preview. The older downloads support Keeper only. Find the files under **Assets** on [GitHub Releases](https://github.com/qntn-dev/vaultbridge-releases/releases).
 
-The app tells you when there's a new version and installs it for you. Releases marked Pre-release are test versions. You install those by hand.
+| Download | Password managers | Installation |
+| --- | --- | --- |
+| [Windows 0.2.70](https://github.com/qntn-dev/vaultbridge-releases/releases/tag/v0.2.70) (preview) | Keeper, 1Password and IT Glue | Extract the zip file and double-click `Installeer.cmd`. |
+| [Windows 0.2.28](https://github.com/qntn-dev/vaultbridge-releases/releases/tag/v0.2.28) | Keeper only | Run `Vaultbridge-0.2.28-setup.exe` and open Vaultbridge from the Start menu. |
+| [Mac: Kluis 0.1.0](https://github.com/qntn-dev/vaultbridge-releases/releases/tag/v0.1.0) (preview) | Keeper only | On macOS 26 or later, open the `.dmg`, drag **Kluis** to **Applications** and open it from there. |
 
-## Something not working?
+If your computer can’t verify the publisher, ask your administrator for a signed installer.
 
-The app usually says what's wrong and offers a button to fix it. If that doesn't help, open an issue here and add the lines from `%LOCALAPPDATA%\Kluis\Logs\dienst.log` around the time it went wrong. Remove usernames and addresses first.
+## Connect your vaults
+
+Open Vaultbridge and follow the prompts for your first account. For each additional account, choose **Settings > Vaults > Add Vault…**. In the Mac preview, use the **Accounts** section in Settings.
+
+- **Keeper:** On Windows, install [Python (x64)](https://www.python.org/downloads/windows/) first. Enter your Keeper email address and select your region. Repeat for each Keeper account.
+- **1Password:** Install 1Password CLI if prompted. Unlock the 1Password app, go to **Settings > Developer** and turn on **Integrate with 1Password CLI**. Return to Vaultbridge and select **Check Again**.
+- **IT Glue:** Connect to your office network or VPN. Select **Sign In** and sign in with your work account.
+
+## Use your vaults in Chrome or Edge
+
+The extension uses the accounts you connected in the desktop app. Start Vaultbridge, then follow these steps once per browser:
+
+1. Open `chrome://extensions` in Chrome or `edge://extensions` in Edge.
+2. Turn on **Developer mode** and select **Load unpacked**.
+3. Choose the extension folder:
+   - **Windows:** Paste `%LOCALAPPDATA%\Kluis\venster\pagina` into the folder picker’s address bar.
+   - **Mac:** Extract [`vaultbridge-extensie-0.1.0.zip`](https://github.com/qntn-dev/vaultbridge-releases/releases/tag/v0.1.0) and select the extracted folder. Leave it in place.
+
+To leave your personal logins out of a work browser’s search results, open the account menu at the top left of the extension and deselect your personal account. It stays connected in the desktop app.
+
+## Missing a login?
+
+If an entire vault is missing, open and unlock Vaultbridge. Select **Sign In Again…** next to the affected account if its session has expired.
+
+If a login appears in the app but not in the extension, check that its account and folder are selected in the extension’s account menu.
+
+[Report a problem](https://github.com/qntn-dev/vaultbridge-releases/issues) with your app version, browser and error message. Leave out passwords, verification codes and client details.
