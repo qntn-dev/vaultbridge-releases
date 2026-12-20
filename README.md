@@ -1,20 +1,12 @@
 # Vaultbridge for Windows
 
-Vaultbridge puts your passwords from Keeper, 1Password and IT Glue in one place and fills them in for you in the browser. No more opening each vault separately or copying and pasting passwords.
+Vaultbridge is one password manager on top of the vaults you already use. It connects to Keeper, 1Password and IT Glue and brings them together in a single app and a single browser extension.
 
-## In the browser
+It's for people who work in several vaults at once, like an IT team with customer passwords in IT Glue and their own in Keeper. Instead of three apps and three browser extensions, you have one list and one search across all of them.
 
-Open a sign-in page and Vaultbridge shows the logins for that site right under the field. Click one and your username and password are filled in. If the login has a two-factor code, Vaultbridge fills that in at the next step. Logins with a passkey work too.
+Your passwords stay in those vaults. A new or changed login goes straight into the vault you pick, so colleagues who use that vault see it too.
 
-Sign in with a password Vaultbridge doesn't know yet and it asks whether to save it. Change a password on a site and it offers to update the one in your vault. Nothing is saved without your click.
-
-From the extension you can also search all your vaults, add a new login with a generated password, and scan a two-factor QR code on the page.
-
-## The app
-
-The app shows all your vaults side by side, with folders, search and the details of each item. Copy a username, password or code, open the website, or edit an item. You can add more than one Keeper account.
-
-Vaultbridge starts when you sign in to Windows and stays in the system tray, so the browser can always reach it. Lock it when you walk away.
+You can connect more than one Keeper account, and the app sits in the system tray so the extension always works.
 
 ## Installing
 
