@@ -11,14 +11,14 @@
     "minimaal": "26.0"
   },
   "windows": {
-    "versie": "0.2.72",
+    "versie": "0.2.73",
     "gepubliceerd": "2026-12-22",
-    "url": "https://github.com/qntn-dev/vaultbridge-releases/releases/download/v0.2.72/Vaultbridge-0.2.72-setup.exe",
-    "omvang": 109010853,
-    "sha256": "f5f227ec9476cdc4502767026b2de367c45ef1568edeb84fbcb2ae65cee2b2dd",
-    "handtekening": "MEQCIGyts6fb0EBs9lqAxnRDwTpfaa0ZAsRX9y7ZhikH1QqQAiAnOiFgPMzE882RSEHcd6Tf32DqydpsSkwk6yE5OHQBLA==",
-    "samenvatting": "Simpler installation, signed updates and clearer messages.",
-    "notities": "One frontend for all your password managers.\n\n- **Simpler installation:** download the setup file, open it and click **Install**. No administrator rights needed.\n- **Updates:** Vaultbridge only installs updates signed with its own update key.\n- **Browser extension:** the app guides you through adding the extension after you connect your first vault. You can also start this from **Settings > General**.\n- **Clearer messages:** the extension only says the vault is locked when it is. For other problems, it shows the actual cause.\n\nWindows may warn about an unknown publisher the first time. Click **More info**, then **Run anyway**."
+    "url": "https://github.com/qntn-dev/vaultbridge-releases/releases/download/v0.2.73/Vaultbridge-0.2.73-setup.exe",
+    "omvang": 109031884,
+    "sha256": "ba82502b140a9448c489c08bd680aab7e08e1112ca512ba5f416f2bab4f8b961",
+    "handtekening": "MEUCIQC3KEhw93VN/xd4Gf6RUh0chJ1wXBC60byKKgEBuTcTfQIgIgXuw+/WLZuluTpx6DLQM6btvSiVnvVe1uoDG+4L7nI=",
+    "samenvatting": "Safer sign-in and a clearer loading screen.",
+    "notities": "- The login list now ignores simulated keystrokes from websites.\n- Vaultbridge keeps Azure virtual machines separate from Microsoft sign-in pages and from each other.\n- The extension loads the list once and shows placeholder rows while you wait.\n\nAfter updating, reload the Vaultbridge extension and refresh open tabs."
   },
   "extensie": {
     "url": "https://github.com/qntn-dev/vaultbridge-releases/releases/download/v0.1.0/vaultbridge-extensie-0.1.0.zip",
