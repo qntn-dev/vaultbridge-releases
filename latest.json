@@ -11,13 +11,14 @@
     "minimaal": "26.0"
   },
   "windows": {
-    "versie": "0.2.28",
-    "gepubliceerd": "2026-10-27",
-    "url": "https://github.com/qntn-dev/vaultbridge-releases/releases/download/v0.2.28/Vaultbridge-0.2.28-setup.exe",
-    "omvang": 86258883,
-    "sha256": "28ed9530764d98e0f547305dc3adb3ecb3d7629b9f187afb5b26b4a38d073816",
-    "samenvatting": "Vaultbridge now updates itself; Sign In Again when the Keeper login expired.",
-    "notities": "- Vaultbridge now updates itself: it checks for a new version at start and installs it after you agree (Settings > About > Check for Updates to check by hand). Coming from an older version, install this one by hand once.\n- When your Keeper login has expired, the app shows \"Sign In Again…\" and opens the sign-in for that vault.\n- The app notices when the first setup was done in the browser extension, without a restart.\n- An interrupted sign-in shows a message instead of waiting forever, and the app and the extension no longer stop each other's sign-in.\n"
+    "versie": "0.2.72",
+    "gepubliceerd": "2026-12-22",
+    "url": "https://github.com/qntn-dev/vaultbridge-releases/releases/download/v0.2.72/Vaultbridge-0.2.72-setup.exe",
+    "omvang": 109010853,
+    "sha256": "f5f227ec9476cdc4502767026b2de367c45ef1568edeb84fbcb2ae65cee2b2dd",
+    "handtekening": "MEQCIGyts6fb0EBs9lqAxnRDwTpfaa0ZAsRX9y7ZhikH1QqQAiAnOiFgPMzE882RSEHcd6Tf32DqydpsSkwk6yE5OHQBLA==",
+    "samenvatting": "Simpler installation, signed updates and clearer messages.",
+    "notities": "One frontend for all your password managers.\n\n- **Simpler installation:** download the setup file, open it and click **Install**. No administrator rights needed.\n- **Updates:** Vaultbridge only installs updates signed with its own update key.\n- **Browser extension:** the app guides you through adding the extension after you connect your first vault. You can also start this from **Settings > General**.\n- **Clearer messages:** the extension only says the vault is locked when it is. For other problems, it shows the actual cause.\n\nWindows may warn about an unknown publisher the first time. Click **More info**, then **Run anyway**."
   },
   "extensie": {
     "url": "https://github.com/qntn-dev/vaultbridge-releases/releases/download/v0.1.0/vaultbridge-extensie-0.1.0.zip",
